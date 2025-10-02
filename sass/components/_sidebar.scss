@@ -1,0 +1,49 @@
+aside {
+    position: fixed;
+    width: 250px;
+    background-color: white;
+    height: calc(100vh - 60px);
+    right: -250px;
+    transition: 0.3s;
+    z-index: 2000;
+
+    .mobile-menu {
+        padding: 20px;
+
+        .sidebar-info {
+            display: flex;
+            gap: 5px;
+        }
+
+        .sidebar-logo {
+            width: 50px;
+        }
+
+        ul {
+            list-style: none;
+            margin-top: 40px;
+
+            li {
+                padding: 10px;
+                border-bottom: 1px solid #eaeaea;
+
+                i {
+                    color: #003366;
+                }
+
+
+                    a {
+                        color: black;
+                    }
+
+                &:hover {
+                    background-color: #eeee;
+                    cursor: pointer;
+                    border-radius: 5px;
+                }
+
+            }
+        }
+
+    }
+}

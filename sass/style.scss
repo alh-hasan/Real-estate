@@ -1,0 +1,17 @@
+// components
+@import './components/buttons';
+@import './components/product';
+@import './components/testimonial';
+@import './components/sidebar';
+
+// helpers
+@import './helpers/variables';
+@import './helpers/global';
+@import './helpers/mixins';
+
+// layout
+@import './layout/footer';
+@import './layout/header';
+
+// pages
+@import './pages/index';
